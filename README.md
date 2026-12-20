@@ -2,7 +2,7 @@
 
 Predicts whether a telecom customer will leave (churn), using the Telco Customer Churn dataset (7,032 customers after cleaning).
 
-**Live app:** APP_LINK
+prediction ∙ main ∙ app.py
 
 ## What I did
 - Cleaned the data (fixed blank TotalCharges values, removed customerID)
