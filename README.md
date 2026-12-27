@@ -26,3 +26,13 @@ Reason: missing a customer who leaves costs more than a false alarm, so recall m
 - `telicom_DS.ipynb`: data cleaning, EDA and model training
 - `app.py`: Streamlit app
 - `churn_model.pkl`, `scaler.pkl`, `columns.pkl`: saved model files
+
+## Pages
+- **Customer Churn Prediction**: predicts churn for a single customer (Logistic Regression, recall 0.80)
+- **Model Builder**: upload any churn CSV, auto-clean it, explore a filterable dashboard, train and compare Logistic Regression and Random Forest
+
+- `app.py`: page navigation
+- `predict_page.py`: single customer prediction form
+- `model_builder_page.py`: dataset upload, dashboard and model builder
+- `churn_model.pkl`, `scaler.pkl`, `columns.pkl`: saved model files
+- `telicom_DS.ipynb`: data cleaning, EDA and model training
